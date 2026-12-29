@@ -91,32 +91,6 @@ Built by the Nafzhalii team. My role is founder and project manager.
   </tr>
 </table>
 
-### Code on GitHub
-
-<table>
-  <tr>
-    <td>
-      <strong><a href="https://github.com/Elgahed/NTI-Advanced-Data-Analysis-Marketing-Campaign">Marketing Campaign Analysis</a></strong><br>
-      Analysis of 9,900 ad-performance records by channel, city, device and campaign: cleaning and exploration in Python, SQL queries, a random forest regressor and a Power BI dashboard.<br>
-      <sub>Python, Pandas, scikit-learn, SQL, Power BI</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><a href="https://github.com/Elgahed/Bike-Sharing-Demand-Prediction">Bike Sharing Demand Prediction</a></strong><br>
-      Regression study on bike rental counts with heavily missing data. Uses scikit-learn pipelines for imputation, transformation and encoding, then compares linear, polynomial and SGD models on RMSE.<br>
-      <sub>Python, Pandas, scikit-learn, Seaborn</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong><a href="https://github.com/Elgahed/CPU-Scheduling-Algorithms-Simulator">CPU Scheduling Simulator</a></strong><br>
-      Desktop tool for studying FCFS, SJF, Priority and Round Robin. Enter CPU burst times, pick an algorithm, and read the waiting and turnaround time for each process.<br>
-      <sub>Java, Swing</sub>
-    </td>
-  </tr>
-</table>
-
 ## Experience & Leadership
 
 - **Founder, [Nafzhalii](https://nafzhalii.com/)** — Leading a software company focused on web platforms, mobile applications, AI solutions, and custom software for businesses.
@@ -131,7 +105,7 @@ Built by the Nafzhalii team. My role is founder and project manager.
 
 ## Training & Certifications
 
-- **NTI – Advanced Data Analysis:** Data Analytics, Data Visualization, Excel, Python, and Business Intelligence. ([Marketing Campaign Project](https://github.com/Elgahed/NTI-Advanced-Data-Analysis-Marketing-Campaign))
+- **NTI – Advanced Data Analysis:** Data Analytics, Data Visualization, Excel, Python, and Business Intelligence. 
 - **NTI – Artificial Intelligence:** Machine Learning, Deep Learning, and Natural Language Processing (NLP).
 - **HP – Data Science & Analytics:** Data science and analytical foundations.
 - **IBM – AI Learning:** Artificial Intelligence fundamentals and applications.
