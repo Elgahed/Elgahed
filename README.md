@@ -14,31 +14,59 @@ Egypt · [LinkedIn](https://www.linkedin.com/in/mohamed-elgahed/) · [nafzhalii.
 
 ## About
 
-I founded [Nafzhalii](https://nafzhalii.com/), where we build web platforms, mobile apps, AI systems and custom software for businesses. I lead the company's direction and its project delivery.
+I’m the Founder of [Nafzhalii](https://nafzhalii.com/), a technology company focused on building digital products, scalable software solutions, AI-powered systems, and custom applications. I lead the company’s strategic direction, business development, and project delivery, turning ideas into solutions that create real business value.
 
-I also manage projects at [CasaNest](https://casanesteg.com/en/eg), a B2B supplier that equips offices, hotels and institutions across Egypt.
+I also serve as Project Manager at [CasaNest](https://casanesteg.com/en/eg), a B2B supply and project solutions company serving businesses, hotels, educational institutions, and organizations across Egypt. My role involves overseeing projects, coordinating operations, and driving execution.
 
-My academic background is in computer science, and I specialize in data analysis and AI.
+I’m also a Co-Founder of **ACEDVIA**, a platform that helps students pursue Master’s degree opportunities in Italy. We provide end-to-end support throughout the application journey, including application procedures, consultations, a dedicated chatbot, and a student community designed to guide applicants at every step.
+
+With an academic background in Computer Science and a professional focus on Data Analytics and Artificial Intelligence, I bring together business strategy, technology, and product development to build solutions that scale.
 
 ## Current focus
 
-- **AI-powered solutions:** putting machine learning and language models to work inside business software.
-- **Analytics and BI:** taking raw data through SQL and Python to a dashboard people can use.
-- **Scalable applications:** web and mobile products built to be maintained after launch.
-- **Product development:** scope, priorities and delivery from first brief to release.
+- **Business Growth:** Building and scaling technology-driven businesses.
+- **AI & Innovation:** Developing practical AI solutions that solve business problems.
+- **Software Development:** Building scalable web platforms, mobile apps, and digital products.
+- **Product & Strategy:** Leading product vision, business strategy, and execution.
 
-## Technical skills
+## Technical Skills
 
-Badges mark what you can see in my public repositories. Plain text is working knowledge or ongoing learning.
+**Programming & Development**
 
-| Area | Tools |
-| :-- | :-- |
-| **Programming** | ![Python](https://img.shields.io/badge/Python-30363D?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-30363D?style=flat-square) ![Java](https://img.shields.io/badge/Java-30363D?style=flat-square)<br>Dart |
-| **Data analysis** | ![Pandas](https://img.shields.io/badge/Pandas-30363D?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-30363D?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-30363D?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-30363D?style=flat-square)<br>Plotly, Excel |
-| **BI** | ![Power BI](https://img.shields.io/badge/Power%20BI-30363D?style=flat-square)<br>Tableau |
-| **ML and NLP** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-30363D?style=flat-square)<br>TensorFlow, PyTorch, Transformers, NLTK, spaCy |
-| **Software** | ![Java Swing](https://img.shields.io/badge/Java%20Swing-30363D?style=flat-square)<br>Flutter, Next.js, Node.js, .NET |
-| **Platforms** | ![Git](https://img.shields.io/badge/Git-30363D?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-30363D?style=flat-square)<br>MongoDB, Supabase, Vercel |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Data Analytics & Business Intelligence**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Artificial Intelligence & Machine Learning**
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**Databases & Tools**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+**Business & Product Management**
+
+Business Strategy · Business Development · Project Management · Product Strategy · Team Leadership · Digital Transformation
 
 ## Featured projects
 
@@ -89,19 +117,30 @@ Built by the Nafzhalii team. My role is founder and project manager.
   </tr>
 </table>
 
-## Experience and leadership
+## Experience & Leadership
 
-- **Founder, [Nafzhalii](https://nafzhalii.com/about).** Software development and digital solutions company.
-- **Project Manager, [CasaNest](https://casanesteg.com/en/eg/about-us).** B2B supply and project solutions.
-- **Lead, Google Developer Student Clubs, Fayoum University (2024–2025).** Led the student community and coordinated its technical and non-technical activities.
+- **Founder, [Nafzhalii](https://nafzhalii.com/)** — Leading a software company focused on web platforms, mobile applications, AI solutions, and custom software for businesses.
 
-## Training
+- **Co-Founder & Project Manager, [CasaNest](https://casanesteg.com/en/eg)** — Managing projects and coordinating business operations for a B2B supply and project solutions company serving organizations across Egypt.
 
-- **NTI:** Advanced Data Analysis ([project](https://github.com/Elgahed/NTI-Advanced-Data-Analysis-Marketing-Campaign))
-- **HP:** Data Science & Analytics
-- **IBM:** AI learning
-- **Networking:** CCNA
+- **Co-Founder, ACEDVIA** — Building an end-to-end platform that helps students pursue Master's degrees in Italy, featuring a structured application process, AI-powered chatbot, consultation services, and student community.
+
+- **Co-Founder, F-Drive** — Building a ride-hailing platform inspired by inDrive, designed for the Fayoum market. Currently working toward its launch.
+
+- **Lead, Google Developer Student Clubs (GDSC), Fayoum University (2024–2025)** — Led a community of 300+ students and coordinated technical and non-technical activities, events, and learning initiatives.
+
+## Training & Certifications
+
+- **NTI – Advanced Data Analysis:** Data Analytics, Data Visualization, Excel, Python, and Business Intelligence. ([Marketing Campaign Project](https://github.com/Elgahed/NTI-Advanced-Data-Analysis-Marketing-Campaign))
+- **NTI – Artificial Intelligence:** Machine Learning, Deep Learning, and Natural Language Processing (NLP).
+- **HP – Data Science & Analytics:** Data science and analytical foundations.
+- **IBM – AI Learning:** Artificial Intelligence fundamentals and applications.
+- **Cisco – CCNA:** Networking fundamentals and network technologies.
 
 ## Contact
 
-For software projects, start at [nafzhalii.com/contact](https://nafzhalii.com/contact). For anything else, message me on [LinkedIn](https://www.linkedin.com/in/mohamed-elgahed/) or find my code at [github.com/Elgahed](https://github.com/Elgahed).
+For software projects and business inquiries, visit [Nafzhalii](https://nafzhalii.com/contact).
+
+For professional connections and other inquiries, reach out via [LinkedIn](https://www.linkedin.com/in/mohamed-elgahed/).
+
+Explore my work and repositories on [GitHub](https://github.com/Elgahed).
