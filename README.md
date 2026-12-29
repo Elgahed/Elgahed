@@ -6,11 +6,11 @@
   </picture>
 </h1>
 
-**Software Engineer | AI & Data | Project Manager | Founder at Nafzhalii**
+**Founder & Co-Founder | Building Technology-Driven Businesses | AI, Software & Business Strategy**
 
-I run a software company, manage its delivery, and work in Python and SQL when the answer is in the data.
+Building businesses, leading teams, and turning ideas into scalable technology-driven solutions.
 
-Egypt · [LinkedIn](https://www.linkedin.com/in/mohamed-elgahed/) · [nafzhalii.com](https://nafzhalii.com/)
+Egypt · [LinkedIn](https://www.linkedin.com/in/mohamed-elgahed/) · [nafzhalii.com](https://nafzhalii.com/) · [casanesteg.com](https://casanesteg.com/)
 
 ## About
 
